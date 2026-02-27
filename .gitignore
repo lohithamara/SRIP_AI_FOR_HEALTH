@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Data files
+Data/
+*.csv
+*.txt
+
+# Visualizations output
+Visualizations/*.png
+Visualizations/*.jpg
+Visualizations/*.pdf
+
+# Model files
+*.h5
+*.pkl
+*.joblib
+*.model
+
+# Logs
+*.log
+logs/
